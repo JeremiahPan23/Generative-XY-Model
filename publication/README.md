@@ -2,6 +2,8 @@
 
 This directory contains selected figures and compact result exports from the project's existing analyses. Updated 2026-10-29 to include work completed through the 2026-10-21 saved-MH analysis. Original experiments, checkpoints and binary records have not been moved or overwritten.
 
+The [Senior Project Report evidence index](report-evidence/README.md) lists the 2026-11-20 additions, including ascending-temperature displays, seven-temperature comparisons, and `16 × 16` scaling summaries.
+
 ## Recent results
 
 | Files | Coverage |

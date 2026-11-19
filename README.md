@@ -4,7 +4,7 @@
 
 An ongoing undergraduate physics research project implementing stochastic path sampling (SPS) on periodic angular variables. The study has progressed from a single-temperature baseline to shared-temperature **free / Nelson** training and a **12-temperature evaluation of frozen models**. Wolff configurations are used for validation, not as SPS training data.
 
-**Updated 2026-10-29.** The latest measurements and saved-data analysis were completed by 2026-10-21; this update publishes selected existing results, not new training. All reported SPS experiments use a **4 x 4 lattice**. The earlier single-temperature study has three training seeds; the shared free/Nelson comparison currently has **one paired training seed, 11**. There is no demonstrated solution to BKT critical slowing down or speedup over Wolff.
+**Updated 2026-11-20.** The main comparison uses a **4 x 4 lattice**. The [report evidence index](publication/report-evidence/README.md) adds the lower-temperature displays and compact summaries for selected **16 x 16** scaling checks. The earlier single-temperature study has three training seeds. The shared free/Nelson comparison uses **one paired training seed, 11**.
 
 ## Current progress
 
@@ -16,6 +16,7 @@ An ongoing undergraduate physics research project implementing stochastic path s
 | Shared-temperature free / Nelson | One model per arm, seed 11, 15,000 updates; both use three prefix losses | Nelson's original three-temperature acceptance **55.03%–56.03%**, candidate-weight ESS/n **51.31%–52.53%** |
 | Frozen-model temperature scan | **4,096 paths per arm**, 12 finite temperatures from **8.7 to 0.87**, one common **1,035-step** full mesh | Nelson acceptance **55.87%–74.83%**, candidate-weight ESS/n **52.28%–83.35%**, higher than free at all 12 sampled temperatures in this evaluation |
 | Saved MH-chain physics | Energy, vortex density and radial susceptibility from **4 x 895 retained records per temperature**, including rejection repeats | Nelson is compatible with Wolff for these observables within the present finite uncertainty; free has finite-chain warnings |
+| Larger-lattice pilots | Initial 16 x 16 evaluation and focused training-grid and legacy controls | [Scaling tables and verification scope](publication/report-evidence/README.md). Initial acceptance was below 7% with finite-chain warnings. |
 
 These stages have different models, meshes and budgets. Their differences cannot all be attributed to Nelson's relation. See [the current progress and evaluation protocol](docs/public/progress.md) for the comparisons, uncertainties, costs and remaining questions.
 
@@ -46,7 +47,7 @@ Both arms share the original three-temperature training task. The importance den
 | [Historical Wolff / flow matching](docs/public/legacy.md) | Seven-temperature Wolff visualizations and the earlier supervised DiT pipeline |
 | [References](literature/README.md) | Foundational papers, attribution and BibTeX |
 
-The current research phase is consolidation of these results and definition of the next replication and mechanism checks. Additional paired training seeds, larger lattices and a matched Wolff cost comparison remain future work, not completed results.
+The current research phase is consolidation of the saved results and targeted diagnosis of the larger-lattice behavior. Paired seed replication and a matched Wolff cost comparison remain open.
 
 ## Install and verify
 

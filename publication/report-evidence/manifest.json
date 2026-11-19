@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "date": "2026-11-20",
+  "artifacts": {
+    "figures/l16_rejections.pdf": "53af3a0f65ad63346a387c131f0396e358ac2aa8ed5ae75d3dba581e56c40d12",
+    "figures/l4_efficiency_ascending.pdf": "2dcec1255a99a0d096c91d57b93e4a9ee57f9a38018377535e10251be11decc5",
+    "figures/l4_nelson_wolff_seven_temperature_gallery.pdf": "a6a74c3fbc9c404ea003d0e528aa12bd0b86caeeb2f49c6746a40eef7707ae24",
+    "figures/l4_nelson_wolff_seven_temperature_means.pdf": "ec763202c119d7edd656b84312156aa41e8b08ddee7ec35b07cdecde011ec752",
+    "figures/l4_physics_ascending.png": "23055f089ad8363d20baca14552d5fceb8046d857e93fae457558f3b8c2be630",
+    "l16_followups.csv": "368b3f792df0740b1e663be39eb7064d90c3c7de89f13f50cce70d455746bea6",
+    "l16_initial_33288.csv": "329c7d0773fd61f9377bffb9155eae2ec65b32ca0113735d602bc134afe0e10c",
+    "l16_legacy_rejection_episodes.csv": "d2ff28734e29c08ef735dd5ee088b537070d308e23458a62d66048c88ddfece6",
+    "l4_configuration_dispersion.csv": "d4cdae8f1f7e8f02687806bc67a608f3517a65d3f3a06d226258289808256e44",
+    "l4_gallery_records.json": "728b29168c7cdc3e98bb40ee242220dd27fbbe29acb1318ffaff1490f3886b02",
+    "README.md": "bb65335335dc77d219a4a6475edafecf00aaa13929b2460d461693aab286fe97",
+    "tools/plot_l4_efficiency_ascending.py": "733eb15ce93e30a5663dcd84cbd0ebd328de591145b111c61555e6538d785b6f",
+    "tools/plot_seven_temperature_gallery.py": "4a354df672ff5af450a407e84708543b469c36de98d962824c610e501b60fb89",
+    "tools/plot_seven_temperature_means.py": "4c3d6b71a834087f0058f5fb53d8c64985398445ead77a8432f61bbc0c840f02"
+  },
+  "scope": "Selected report plots, displayed gallery samples and compact tables. SHA-256 over the artifact bytes."
+}

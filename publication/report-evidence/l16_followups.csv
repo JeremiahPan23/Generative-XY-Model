@@ -1,0 +1,11 @@
+comparison,job,temperature,training_seed,label,candidates,retained,accepted,accepted_fraction,importance_ess_fraction,longest_rejection,verification
+Nelson training-grid comparison,34029,0.92,11,trained32,4096,3580,161,0.044972067039106146,0.0006005474841092487,341,saved-array replay
+Nelson training-grid comparison,34029,0.92,11,trained256,4096,3580,362,0.1011173184357542,0.019922735041472073,262,saved-array replay
+legacy controls,38799,1.0,11,original three layers,4096,3580,340,0.09497206703910614,0.011002291956363016,287,saved-array replay
+legacy controls,39120,1.0,11,full-field dilation,4096,3580,107,0.02988826815642458,0.016026920739817384,497,terminal results
+legacy controls,39247,1.0,11,rotation-relative inputs,4096,3580,44,0.012290502793296089,0.009818224714831065,756,terminal results
+legacy controls,39593,1.0,11,randomized global rotation,4096,3580,49,0.013687150837988826,0.0019947931179688182,578,terminal results
+legacy controls,39662,1.0,11,256-step training grid,4096,3580,250,0.06983240223463687,0.0027236146520242563,736,saved-array replay
+legacy controls,39766,1.0,11,2000 further updates (KL),4096,3580,224,0.06256983240223464,0.015906030425537895,446,saved-array replay
+legacy controls,39766,1.0,11,2000 further updates (LV),4096,3580,126,0.03519553072625698,0.00961838892967142,477,saved-array replay
+legacy controls,39982,1.0,11,eight ordinary convolution layers,4096,3580,202,0.056424581005586595,0.000461,496,terminal results; rounded importance ESS fraction
