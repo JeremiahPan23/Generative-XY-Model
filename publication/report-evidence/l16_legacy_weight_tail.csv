@@ -1,0 +1,3 @@
+job,training_steps,generation_steps,candidates,retained,accepted,candidate_log_weight_sample_variance,variance_ddof,maximum_normalized_weight,top10_normalized_weight,candidate_importance_ess,longest_rejection_run
+38799,32,512,4096,3580,340,6.658651730060754,1,0.12440633543899678,0.304247303924384,45.06538785326291,287
+39662,256,512,4096,3580,250,4.377073206126515,1,0.24216006892588515,0.5295822591174891,11.155925614691354,736

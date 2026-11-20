@@ -1,48 +1,45 @@
-# Published study artifacts
+# Curated study artifacts
 
-This directory contains selected figures and compact result exports from the project's existing analyses. Updated 2026-10-29 to include work completed through the 2026-10-21 saved-MH analysis. Original experiments, checkpoints and binary records have not been moved or overwritten.
+**For the current report, start with the [report evidence index](report-evidence/README.md).** It maps the `4 × 4` results and selected `16 × 16` checks to figures, tables, plotting tools and verification roles.
 
-The [Senior Project Report evidence index](report-evidence/README.md) lists the 2026-11-20 additions, including ascending-temperature displays, seven-temperature comparisons, and `16 × 16` scaling summaries.
+This catalog preserves the earlier public exports, including the package prepared on 2026-10-29 from analyses completed through 2026-10-21. Later report displays live in `report-evidence/`; they do not replace these historical files or turn distinct experimental stages into a single comparison.
 
-## Recent results
+## Shared-temperature and preceding studies
 
-| Files | Coverage |
+| Public files | Scope |
 |---|---|
-| [path_steps_2000.csv](results/path_steps_2000.csv), [figure](figures/path_steps_2000.png) | All 21 fixed-model generation-step settings through N=2000, including three seeds and costs; the local summary-path column is removed |
-| [three_temperatures.csv](results/three_temperatures.csv), [figure](figures/three_temperatures.png) | Nine separately trained single-temperature models; all seeds retained, local summary paths removed |
-| [shared_nelson.csv](results/shared_nelson.csv), [JSON](results/shared_nelson.json), [efficiency](figures/shared_nelson_efficiency.png), [physics](figures/shared_nelson_physics.png) | Shared free/Nelson seed11 pair evaluated at three training temperatures; includes recorded costs and limitations |
-| [multitemperature_efficiency.csv](results/multitemperature_efficiency.csv), [figure](figures/multitemperature_efficiency.png) | Both arms at 12 finite temperatures, 4096 candidates per arm, common 1035-step full mesh |
-| [mh_observables.csv](results/mh_observables.csv), [JSON](results/mh_observables.json), [main figure](figures/mh_observables.png) | Saved MH-chain energy, vortex density and radial susceptibility, both arms, finite-chain warnings and block-length sensitivity |
-| [raw/MH comparison](figures/raw_mh_observables.png), [low-temperature detail](figures/mh_low_temperature.png) | Supplementary generator diagnostics; raw bias remains visible |
+| [shared_nelson.csv](results/shared_nelson.csv), [JSON](results/shared_nelson.json), [efficiency](figures/shared_nelson_efficiency.png), [physics](figures/shared_nelson_physics.png) | Shared free/Nelson seed-11 pair, three training temperatures; includes recorded model costs |
+| [multitemperature_efficiency.csv](results/multitemperature_efficiency.csv), [original display](figures/multitemperature_efficiency.png) | Same frozen pair, 12 finite temperatures, 4,096 candidates per arm on one 1,035-step full mesh |
+| [mh_observables.csv](results/mh_observables.csv), [diagnostic JSON](results/mh_observables.json), [physics](figures/mh_observables.png) | Saved MH-chain energy, vortex density and radial susceptibility; both arms, adverse diagnostics and block-length sensitivity |
+| [raw / MH comparison](figures/raw_mh_observables.png), [low-temperature detail](figures/mh_low_temperature.png) | Supplementary generator diagnostics; raw bias is retained |
+| [path_steps_2000.csv](results/path_steps_2000.csv), [figure](figures/path_steps_2000.png) | 21 fixed-model generation-step settings, three earlier seeds, through `N=2000`; no retraining |
+| [three_temperatures.csv](results/three_temperatures.csv), [figure](figures/three_temperatures.png) | Nine separately trained single-temperature models; not a three-seed Nelson replication |
 
-The [current progress guide](../docs/public/progress.md) explains the different models, sample budgets, normalization, uncertainty and the remaining single-seed scope of the Nelson comparison. Matching MH-corrected observables and higher candidate-weight ESS/n do not establish general mixing, Wolff speedup or BKT scaling.
+The [progress guide](../docs/public/progress.md) explains budgets, normalization, uncertainties and comparisons. Complete-sampler physics uses MH-corrected records, including rejection repeats. Raw is a separate diagnostic. Higher acceptance or candidate-weight ESS/n does not establish a speedup or remove finite-chain limitations.
 
-## Earlier baseline artifacts
+## Original baseline and historical references
 
-| Files | Coverage |
+| Public files | Scope |
 |---|---|
-| [training_budget.csv](results/training_budget.csv), [JSON](results/training_budget.json) | All 27 seed/budget/generation-step settings, including failed screening and unfavorable outcomes; JSON also contains observables, checks and limitations |
-| [generation_steps.csv](results/generation_steps.csv), [JSON](results/generation_steps.json) | Three 5,000-update models evaluated at 32/64/128 steps |
-| [sticking_mechanism.json](results/sticking_mechanism.json) | Recorded 12,406-rejection case, candidates, replay checks and limits |
+| [training_budget.csv](results/training_budget.csv), [JSON](results/training_budget.json), [figure](figures/training_budget.png) | 27 seed/budget/generation-step settings, including unfavorable outcomes and failed screening |
+| [generation_steps.csv](results/generation_steps.csv), [JSON](results/generation_steps.json), [figure](figures/generation_steps.png) | Three 5,000-update models at 32/64/128 generation steps |
+| [sticking_mechanism.json](results/sticking_mechanism.json), [figure](figures/sticking_mechanism.png) | Recorded 12,406-rejection case, replay checks and limits |
+| [Wolff gallery](figures/reference_multitemperature.png), [statistics](figures/reference_statistics.png), [FM / Wolff comparison](figures/legacy_fm_wolff.png) | Separate **32 × 32** historical reference scan and supervised flow-matching baseline; not the current same-size SPS validation |
 
-Corresponding figures are [generation steps](figures/generation_steps.png), [training budget](figures/training_budget.png), and [sticking mechanism](figures/sticking_mechanism.png). PDF copies are supplied where the original analysis generated them.
+PDF copies remain where the original analyses generated them. See the [baseline guide](../docs/public/results.md) and [historical method guide](../docs/public/legacy.md) for context.
 
-Historical context: [seven-temperature Wolff configurations](figures/reference_multitemperature.png), [Wolff statistics](figures/reference_statistics.png), and [the earlier FM/Wolff comparison](figures/legacy_fm_wolff.png). These L=32 reference/baseline results are distinct from the L=4 SPS study.
+## Versions, integrity and reproduction
 
-The [historical result guide](../docs/public/results.md) explains the baseline axes, representative numbers, costs and limitations. Figure copies retain their original labels; the single-temperature studies are distinct from the new shared-model comparison.
+- [manifest.json](manifest.json) covers this historical curated package and an explicit implementation-file list. Figure copies and unchanged tables retain their bytes. CSV column removal and JSON field selection are marked as **derived public exports**, with source and output hashes.
+- [report-evidence/manifest.json](report-evidence/manifest.json) separately fingerprints the later report files. Its [index](report-evidence/README.md#verification-and-reproduction) distinguishes hash checks, public-table redraws, saved-array replay and terminal-result verification.
+- Use a Git commit permalink when citing a fixed version. New report layouts do not silently revise the measurements or the earlier export package. Packaging and hash verification do not recompute physical results.
 
-## Integrity and reproduction
-
-[manifest.json](manifest.json) records repository-relative source filenames, output fingerprints and a reviewed implementation-file list. The old artifact copies remain unchanged. New figures and unchanged tables are byte-identical copies; path-column removal and JSON field selection are explicitly identified as **derived public exports**, with both source and output fingerprints. These exports retain numerical results and adverse diagnostics while omitting private execution paths and unrelated fields. Packaging does not recompute physical measurements or claim a fresh audit of omitted raw data.
-
-From the repository root:
+From the repository root, check the historical curated package without the research archive:
 
 ```bash
 python scripts/build_publication.py --check
 ```
 
-To rebuild the selected exports, restore the local research archive and run `python scripts/build_publication.py`. For a local comparison against the available sources, run `python scripts/build_publication.py --check-sources`; this also verifies that projected exports can be regenerated from their pinned source summaries. `--check` alone requires only the published files and implementation, so it works on a clean clone.
+With its pinned source summaries restored locally, `python scripts/build_publication.py --check-sources` also verifies source hashes and reproducible projections. `python scripts/build_publication.py` rebuilds that package and refuses to overwrite conflicting files; it does not build the later report additions.
 
-A clean clone intentionally lacks checkpoints, raw NPZ records and Wolff tensor datasets, so it cannot redraw original analyses or replay historical chains by itself. Source filenames and hashes identify files; they do not replace them. The exporter uses an explicit implementation allowlist: unrelated local scripts and private configuration files are not silently added to the public manifest.
-
-New experiments can be run using the [root README](../README.md). Historical audits require the omitted archive and compatible environment. Intermediate paths were not recorded, so even the original archive cannot independently recompute every full path density.
+The clone contains compact tables, selected displayed spin records and plotting tools. Full candidate banks, checkpoints, Wolff datasets and execution logs remain in the research archive. Original chain replay and full analysis regeneration require those omitted inputs and a compatible environment. Complete intermediate trajectories were not retained in the endpoint/weight archives. For new baseline experiments, use the [root instructions](../README.md#run-a-new-baseline).
