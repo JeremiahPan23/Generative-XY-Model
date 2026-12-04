@@ -1,0 +1,4 @@
+job_id,parent_checkpoint_job,L,T_terminal,stage,proposal_unit,accepted_count,attempt_count,acceptance_fraction,longest_rejection_run,paired_path_count,chain_count,burn_discarded_per_chain,target_schedule,accepted_by_chain,evidence_scope
+49750,38799,16,1.0,changing_temperature_feedback,single_state_dependent_MH_move,67098,131072,0.5119171142578125,18,256,,0,beta_k=k/512,,returned_saved_state_audit_no_replay_of_missing_proposals_or_uniforms
+49750,38799,16,1.0,last_feedback_interval_only,single_state_dependent_MH_move,129,256,0.50390625,,256,,0,beta=1_final_interval,,returned_saved_state_audit_no_replay_of_missing_proposals_or_uniforms
+49750,38799,16,1.0,fixed_terminal_retained,single_state_dependent_MH_move,1049,2048,0.51220703125,9,,4,128,beta=1_fixed,266|256|268|259,returned_saved_state_audit_no_replay_of_missing_proposals_or_uniforms

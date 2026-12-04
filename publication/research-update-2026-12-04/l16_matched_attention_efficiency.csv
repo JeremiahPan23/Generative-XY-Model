@@ -1,0 +1,4 @@
+model,checkpoint_job,evaluation_job,L,T,training_seed,training_updates,training_steps,generation_steps,candidate_count,retained_attempts,accepted_count,acceptance_fraction,importance_ess_fraction,max_normalized_candidate_weight,longest_rejection_run,sps_warning_count,numeric_precision,evidence_scope
+cnn32,33168,33680,16,0.92,11,15000,32,512,4096,3580,161,0.044972067039106146,0.0006005474841092489,0.6350012213470897,341,11,returned_CSV_precision,archived_frozen_baseline_checked_separately
+mixed_attention32,36747,36747,16,0.92,11,15000,32,512,4096,3580,80,0.0223463687150838,0.0007721617593068405,0.5322650105270162,715,11,returned_CSV_precision,remote_verification_readback_no_local_new_array_replay
+token_transformer32,36964,36964,16,0.92,11,15000,32,512,4096,3580,80,0.0223463687150838,0.0025550,0.2320,631,11,ESS_and_max_weight_from_rounded_returned_percentages_acceptance_from_counts,terminal_result_readback_no_local_new_array_replay

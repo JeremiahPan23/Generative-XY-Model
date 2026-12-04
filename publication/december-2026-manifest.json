@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "published_on": "2026-12-04",
+  "scope": "Senior Project slide PDF, its cover preview and compact tables of previously recorded 16 × 16 comparisons.",
+  "files": {
+    "publication/presentation/cover.png": {
+      "bytes": 139734,
+      "sha256": "efcd85dfc633b2b90678e34f070df23ce820b31c28f1587ffad73c6558708315"
+    },
+    "publication/presentation/PHY4270_Senior_Project_Presentation.pdf": {
+      "bytes": 869955,
+      "sha256": "c48d59d8b7bde2eb4dc089af4873bc88297d9defc7f2a9a46929f41907fb6f34"
+    },
+    "publication/presentation/README.md": {
+      "bytes": 839,
+      "sha256": "40554e4af965affdbf3cf2635b0a4568815f4b68e4eae0e567e6dc902bcb26b1"
+    },
+    "publication/research-update-2026-12-04/l16_low_temperature_scan_36640.csv": {
+      "bytes": 4999,
+      "sha256": "e212ab1f4cc46f52bb1924400e4ae16d55041838e12a345b57e790f054e50938"
+    },
+    "publication/research-update-2026-12-04/l16_matched_attention_efficiency.csv": {
+      "bytes": 944,
+      "sha256": "f19ede7925b4acb420d46de5c89ad817348f8e70c908ecf72a12a39227e90376"
+    },
+    "publication/research-update-2026-12-04/l16_matched_attention_physics.csv": {
+      "bytes": 742,
+      "sha256": "d41d3a631e35694a89bf1aa95371f6ac00b6ea36b678621043e5d06ea1d28f81"
+    },
+    "publication/research-update-2026-12-04/l16_stepwise_feedback_acceptance_49750.csv": {
+      "bytes": 847,
+      "sha256": "0b151cfe3461fc1b2ec7cb59a6eb458c1222c93dbd5c07ac6d1c184c07d46c2f"
+    },
+    "publication/research-update-2026-12-04/l16_stepwise_feedback_physics_49750.csv": {
+      "bytes": 1180,
+      "sha256": "132b99189941b846a6e9ee324cf9c859fedf5a257ded2bbcba82d63571bc2b13"
+    },
+    "publication/research-update-2026-12-04/README.md": {
+      "bytes": 4335,
+      "sha256": "60e5e1e738b76d973c4c00004cef75da6640ae585a645591311dd9f4152c1e0f"
+    }
+  }
+}

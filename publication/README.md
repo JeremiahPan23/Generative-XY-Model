@@ -1,6 +1,8 @@
 # Curated study artifacts
 
-**For the current report, start with the [report evidence index](report-evidence/README.md).** It maps the `4 × 4` results and selected `16 × 16` checks to figures, tables, plotting tools and verification roles.
+**For the current report, start with the [report evidence index](report-evidence/README.md).** It maps the original report comparisons to figures, tables, plotting tools and verification roles.
+
+The [Senior Project presentation](presentation/README.md) summarizes the research. The [December 2026 evidence update](research-update-2026-12-04/README.md) includes the 15-temperature scan, matched global-attention comparisons, and stepwise MH results on the 16 × 16 lattice. The [December manifest](december-2026-manifest.json) records file hashes for this release.
 
 This catalog preserves the earlier public exports, including the package prepared on 2026-10-29 from analyses completed through 2026-10-21. Later report displays live in `report-evidence/`; they do not replace these historical files or turn distinct experimental stages into a single comparison.
 

@@ -2,13 +2,15 @@
 
 **Data-free stochastic path sampling (SPS) for the two-dimensional XY model.** This undergraduate research project studies periodic angular kernels, shared-temperature training and a Nelson-tied backward drift. Wolff samples provide independent validation. SPS training uses the model energy and path probabilities.
 
-**Updated 2026-11-20.** The main result is a **4 × 4**, shared free/Nelson comparison with **one paired training seed, 11**. Selected **16 × 16** experiments examine the loss of sampling efficiency and long rejection episodes. The earlier single-temperature baseline used three training seeds.
+**Updated 2026-12-04.** The main result is a **4 × 4**, shared free/Nelson comparison with **one paired training seed, 11**. Selected **16 × 16** experiments examine scaling, low temperatures, global attention and stepwise correction. The earlier single-temperature baseline used three training seeds.
 
 ## Find your route
 
 | I want to… | Start here |
 |---|---|
+| Read the Senior Project presentation | [Presentation and cover preview](publication/presentation/README.md) |
 | Inspect the report's figures, numbers and verification scope | [Report evidence index](publication/report-evidence/README.md) |
+| Inspect the later **16 × 16** comparisons | [Low-temperature, attention and stepwise MH tables](publication/research-update-2026-12-04/README.md) |
 | Understand the algorithm and probability conventions | [Method](docs/public/method.md) |
 | Follow the experimental comparisons and limitations | [Progress guide](docs/public/progress.md) |
 | Browse the earlier result exports and their versions | [Publication catalog](publication/README.md) |
@@ -19,6 +21,7 @@
 
 - **On 4 × 4**, frozen shared models were evaluated at 12 finite temperatures, including the three training temperatures. Nelson acceptance was **55.87%–74.83%** and candidate-path importance ESS/n **52.28%–83.35%**, higher than free at all 12 points in this evaluation. MH-corrected energy, vortex density and radial susceptibility were compatible with same-size Wolff references within the present finite uncertainty. Free has finite-chain warnings.
 - **On 16 × 16**, initial shared-model acceptance was below 7%, with finite-chain warnings. A focused Nelson training-grid comparison improved acceptance from **4.50% to 10.11%** at `T=0.92`. Physical validation of that comparison remains open. Separate legacy controls at `T=1.0` include a **736-attempt rejection episode** reproduced from saved candidate weights and decision uniforms. Each of these measurements uses its own stated protocol.
+- **Later 16 × 16 checks.** The 15-point scan at temperatures 0.10–2.00 had chain warnings throughout. Both global-attention variants accepted **2.23%** of whole-path proposals at T=0.92, compared with **4.50%** for the matched CNN. Stepwise feedback accepted **51.19%** of single-step proposals, and its endpoint estimates moved farther from Wolff.
 - Training-seed reproducibility, full equilibration, BKT scaling and speed relative to Wolff remain open. Acceptance, candidate-weight ESS/n, observable-chain ESS and effective samples per second answer different questions.
 
 ![4 × 4 Nelson MH-corrected physics versus Wolff](publication/report-evidence/figures/l4_physics_ascending.png)

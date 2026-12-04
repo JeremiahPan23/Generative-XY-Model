@@ -1,0 +1,5 @@
+method,source_evaluation_job,L,T,record_count,energy_per_bond,vorticity_density,chi_radial,warning_count,numeric_precision,evidence_scope
+cnn32,33680,16,0.92,3580,-0.700571,0.012090,0.943397,11,six_decimal_places_as_returned,rounded_remote_or_terminal_summary_no_new_local_replay
+mixed_attention32,36747,16,0.92,3580,-0.684417,0.014259,1.478686,11,six_decimal_places_as_returned,rounded_remote_or_terminal_summary_no_new_local_replay
+token_transformer32,36964,16,0.92,3580,-0.692080,0.013148,1.201502,11,six_decimal_places_as_returned,rounded_remote_or_terminal_summary_no_new_local_replay
+wolff_reference,33288,16,0.92,16384,-0.711982,0.010330,0.966718,0,six_decimal_places_as_returned,rounded_remote_or_terminal_summary_no_new_local_replay
