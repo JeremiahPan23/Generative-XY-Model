@@ -8,12 +8,12 @@
       "sha256": "efcd85dfc633b2b90678e34f070df23ce820b31c28f1587ffad73c6558708315"
     },
     "publication/presentation/PHY4270_Senior_Project_Presentation.pdf": {
-      "bytes": 869955,
-      "sha256": "c48d59d8b7bde2eb4dc089af4873bc88297d9defc7f2a9a46929f41907fb6f34"
+      "bytes": 943379,
+      "sha256": "9eca099cd95135adad1e0b2af9df67dd18ac5b0c0c220d6f9060ae89c0737c9d"
     },
     "publication/presentation/README.md": {
-      "bytes": 839,
-      "sha256": "40554e4af965affdbf3cf2635b0a4568815f4b68e4eae0e567e6dc902bcb26b1"
+      "bytes": 967,
+      "sha256": "bc93e3f02b5fae0260a2c29ed4ce40803a240b35433f9514dba56b27c2dabc40"
     },
     "publication/research-update-2026-12-04/l16_low_temperature_scan_36640.csv": {
       "bytes": 4999,
@@ -39,5 +39,6 @@
       "bytes": 4335,
       "sha256": "60e5e1e738b76d973c4c00004cef75da6640ae585a645591311dd9f4152c1e0f"
     }
-  }
+  },
+  "presentation_updated_on": "2026-12-10"
 }
