@@ -1,28 +1,30 @@
 # Generative-XY-Model
 
-**Data-free stochastic path sampling (SPS) for the two-dimensional XY model.** This undergraduate research project studies periodic angular kernels, shared-temperature training and a Nelson-tied backward drift. Wolff samples provide independent validation. SPS training uses the model energy and path probabilities.
+**Completed PHY4270 Senior Project, The Chinese University of Hong Kong, Shenzhen.** Jiaxin Pan defended the project on 11 December 2026 and submitted the final report and presentation slides to Professor Kai Zhou.
 
-**Updated 2026-12-04.** The main result is a **4 × 4**, shared free/Nelson comparison with **one paired training seed, 11**. Selected **16 × 16** experiments examine scaling, low temperatures, global attention and stepwise correction. The earlier single-temperature baseline used three training seeds.
+The project investigated data-free stochastic path sampling (SPS) for the two-dimensional XY model. It used periodic angular kernels, shared-temperature training and a Nelson-tied backward drift. Wolff simulations supplied independent reference samples.
 
 ## Find your route
 
 | I want to… | Start here |
 |---|---|
+| Read the final report | [Final Report PDF](publication/final-report/PHY4270_Final_Report.pdf) |
 | Read the Senior Project presentation | [Presentation and cover preview](publication/presentation/README.md) |
 | Inspect the report's figures, numbers and verification scope | [Report evidence index](publication/report-evidence/README.md) |
 | Inspect the later **16 × 16** comparisons | [Low-temperature, attention and stepwise MH tables](publication/research-update-2026-12-04/README.md) |
 | Understand the algorithm and probability conventions | [Method](docs/public/method.md) |
-| Follow the experimental comparisons and limitations | [Progress guide](docs/public/progress.md) |
+| Trace the original small-lattice comparisons | [October 4 × 4 study](docs/public/progress.md) |
 | Browse the earlier result exports and their versions | [Publication catalog](publication/README.md) |
 | Read the original baseline or supervised flow-matching history | [Baseline results](docs/public/results.md) · [Historical Wolff / FM](docs/public/legacy.md) |
 | Check the code or run a new baseline | [Install and verify](#install-and-verify) · [Run a new baseline](#run-a-new-baseline) |
 
-## Current evidence
+## Research findings
 
 - **On 4 × 4**, frozen shared models were evaluated at 12 finite temperatures, including the three training temperatures. Nelson acceptance was **55.87%–74.83%** and candidate-path importance ESS/n **52.28%–83.35%**, higher than free at all 12 points in this evaluation. MH-corrected energy, vortex density and radial susceptibility were compatible with same-size Wolff references within the present finite uncertainty. Free has finite-chain warnings.
-- **On 16 × 16**, initial shared-model acceptance was below 7%, with finite-chain warnings. A focused Nelson training-grid comparison improved acceptance from **4.50% to 10.11%** at `T=0.92`. Physical validation of that comparison remains open. Separate legacy controls at `T=1.0` include a **736-attempt rejection episode** reproduced from saved candidate weights and decision uniforms. Each of these measurements uses its own stated protocol.
+- **On 16 × 16**, initial shared-model acceptance was below 7%, with finite-chain warnings. A focused Nelson training-grid comparison improved acceptance from **4.50% to 10.11%** at `T=0.92`. The physical checks did not establish reliable sampling in that comparison. Separate legacy controls at `T=1.0` include **736 consecutive rejections** reproduced from saved candidate weights and decision uniforms.
 - **Later 16 × 16 checks.** The 15-point scan at temperatures 0.10–2.00 had chain warnings throughout. Both global-attention variants accepted **2.23%** of whole-path proposals at T=0.92, compared with **4.50%** for the matched CNN. Stepwise feedback accepted **51.19%** of single-step proposals, and its endpoint estimates moved farther from Wolff.
-- Training-seed reproducibility, full equilibration, BKT scaling and speed relative to Wolff remain open. Acceptance, candidate-weight ESS/n, observable-chain ESS and effective samples per second answer different questions.
+- The **final report** includes the 256-, 512- and 2,048-step generation comparison using one frozen legacy model, and the training loss histories for six saved SPS runs.
+- The shared-model comparison used one paired training seed. The experiments did not establish full equilibration, BKT scaling or a speed advantage over Wolff. Acceptance, candidate-weight ESS/n and observable-specific effective samples per second measure different aspects of the sampler.
 
 ![4 × 4 Nelson MH-corrected physics versus Wolff](publication/report-evidence/figures/l4_physics_ascending.png)
 
@@ -69,7 +71,8 @@ The template's default evaluation is shorter than the long-chain baseline study.
 | Location | Role |
 |---|---|
 | `src/`, `scripts/`, `configs/`, `tests/` | Selected implementation, baseline settings, CLI and synthetic checks; the `L=8` option is not a reported result |
-| [docs/public/](docs/public/) | Method, progress and historical explanations |
+| [docs/public/](docs/public/) | Method and historical study records |
+| [Final deliverables](publication/README.md#final-deliverables) | Final Report, presentation and file checksums |
 | [publication/report-evidence/](publication/report-evidence/README.md) | Report figures, compact evidence tables and selected displayed spin records |
 | [publication/](publication/README.md) | Earlier curated exports with source/output fingerprints |
 | [literature/](literature/README.md) | References and attribution |
@@ -78,6 +81,6 @@ Checkpoints, full candidate/chain banks, Wolff tensor datasets, downloaded bundl
 
 ## Attribution
 
-The project adapts Chen et al.'s SPS framework to XY angles and studies a Nelson-tied drift. The references identify the original work on SPS, Nelson’s relation, Wolff, DiT and flow matching. See the [method](docs/public/method.md) and [references](literature/README.md). Historical DiT/FM code is retained for context; it is distinct from the current SPS study.
+The project adapted Chen et al.'s SPS framework to XY angles and studied a Nelson-tied drift. See the [method](docs/public/method.md) and [references](literature/README.md) for the original work on SPS, Nelson’s relation, Wolff, DiT and flow matching. The repository preserves the earlier supervised DiT/flow-matching experiments for historical context.
 
-AI coding assistants supported implementation and explanatory materials. This repository records finite experiments and open questions, not a published-paper or established-novelty claim.
+AI coding assistants supported implementation and explanatory materials, as described in the completed report.

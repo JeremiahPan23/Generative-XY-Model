@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "project_status": "completed",
+  "defense_date": "2026-12-11",
+  "files": {
+    "publication/final-report/PHY4270_Final_Report.pdf": {
+      "bytes": 2416114,
+      "sha256": "b44727892805098f081d74ac1cade66562317fa5e5bf7043e1ba90304c28de62"
+    },
+    "publication/presentation/PHY4270_Senior_Project_Presentation.pdf": {
+      "bytes": 871857,
+      "sha256": "33f55672b4727f72fcd76fe6208eddfa1d22c834657d2a782b6f4841773086c8"
+    }
+  },
+  "report_edition": "Public copy with the student number omitted and one evidence hyperlink corrected."
+}

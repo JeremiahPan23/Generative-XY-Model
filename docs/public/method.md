@@ -1,6 +1,6 @@
 # Data-free stochastic path sampling for the XY model
 
-This repository implements and studies an XY adaptation of stochastic path sampling (SPS). The current experiments establish a small-system baseline and analyze its sampling limitations. They do **not** establish that generative sampling solves critical slowing down near the Berezinskii-Kosterlitz-Thouless (BKT) transition.
+The completed project adapted stochastic path sampling (SPS) to XY angles. It established a small-system baseline and diagnosed limitations on larger lattices. The [final report](../../publication/final-report/PHY4270_Final_Report.pdf) describes both results and the limits of the evidence about the Berezinskii-Kosterlitz-Thouless (BKT) transition.
 
 ## Physical target and units
 
@@ -10,7 +10,7 @@ $$
 H(\theta)=-J\sum_{x,y}\left[\cos(\theta_{x,y}-\theta_{x+1,y})+\cos(\theta_{x,y}-\theta_{x,y+1})\right].
 $$
 
-The desired equilibrium density is proportional to `exp(-beta * H)`. Published SPS experiments use `L=4`, `J=1`, and `k_B=1`. The initial baseline fixes `beta=1.12`, corresponding to `T≈0.893`; later studies add separate-temperature and shared-temperature training, followed by a frozen-model scan from `T=8.7` to `0.87`. There are 16 spins and 32 bonds. Plots report **energy per bond**, `e=H/(2L^2)`, rather than total energy or energy per site.
+The desired equilibrium density is proportional to `exp(-beta * H)`. The simulations set `J=1` and `k_B=1`. The `L=4` example has 16 spins and 32 bonds. The original baseline used `beta=1.12`, corresponding to `T≈0.893`. Later experiments used separate-temperature and shared-temperature training, a frozen-model scan from `T=8.7` to `0.87`, and tests at `L=16`. Plots report **energy per bond**, `e=H/(2L^2)`.
 
 This temperature motivates a study near the large-system BKT region; a `4 x 4` lattice does not establish thermodynamic critical behavior.
 
@@ -18,7 +18,7 @@ This temperature motivates a study near the large-system BKT region; a `4 x 4` l
 
 Training does not read a precomputed dataset of equilibrium configurations. Instead, the model generates its own random paths and receives feedback from the known Hamiltonian and the probabilities of those paths. “Data-free” does not mean that training uses no samples: each update uses 64 newly generated paths.
 
-Wolff cluster sampling has a separate role: it supplies an independently generated reference for validation. Its configurations do not enter the SPS training objective. The earlier supervised flow-matching notebooks used Wolff training data and are a historical baseline, not the current data-free method.
+Wolff cluster sampling supplies an independently generated reference for validation. The SPS training objective uses its own paths. The earlier supervised flow-matching notebooks used Wolff training data and document the historical baseline.
 
 ## Generating a candidate
 
@@ -79,7 +79,7 @@ $$
 
 The gradient is of the **total** Hamiltonian. The constructed backward drift is not clipped again to the learned CNN output bound. This is a score-based structural constraint, not a guarantee of exact finite-step time reversal. Both arms still train with energy and path probabilities; free is not a physics-free baseline, and Nelson does not depend on a trained free model to run.
 
-For the three prefix endpoints at `T=0.92, 1/1.12, 0.87`, the objective is the equal mean of their negative log-weight expectations, divided by `V`. The 32-step training mesh reaches each exact endpoint. Kernels use the actual interval length; forward drift is evaluated at the interval start, backward drift at its end, and the common noise standard deviation at the midpoint. Parameters and budgets are given in [current progress](progress.md).
+For the three prefix endpoints at `T=0.92, 1/1.12, 0.87`, the objective is the equal mean of their negative log-weight expectations, divided by `V`. The 32-step training mesh reaches each exact endpoint. Kernels use the actual interval length; forward drift is evaluated at the interval start, backward drift at its end, and the common noise standard deviation at the midpoint. The [October 4 × 4 study](progress.md) documents the parameters and budgets.
 
 The shared model, raw-frame collector and scored replay/MH kernels are included as [sps_nelson.py](../../src/sps_nelson.py), [sps_intermediate.py](../../src/sps_intermediate.py), and [sps_intermediate_efficiency.py](../../src/sps_intermediate_efficiency.py). The original production launch scripts and historical model archives are not distributed as a ready-to-replay experiment. Existing tests validate these kernels using synthetic inputs.
 

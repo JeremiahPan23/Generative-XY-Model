@@ -1,6 +1,6 @@
-# Current progress: from the baseline to a frozen-model temperature scan
+# Archived 4 × 4 study: from the baseline to a frozen-model temperature scan
 
-Public summary updated **2026-10-29**, using experiments and saved-data analyses completed by **2026-10-21**. This page curates existing evidence; it does not report new training from the documentation update.
+This October 2026 record covers results completed by **2026-10-21** and first published on **2026-10-29**. See the [final report](../../publication/final-report/PHY4270_Final_Report.pdf) for the completed Senior Project and the later 16 × 16 experiments.
 
 All results below use `L=4`, `J=1`. The **three training seeds** belong to the older single-temperature studies. The newer shared free/Nelson comparison has **one paired training seed, 11**. Wolff configurations remain validation data only.
 
@@ -125,12 +125,12 @@ The complete algorithm includes MH, so its physical evaluation uses MH output. R
 
 The [0.87–0.95 linear-axis detail](../../publication/figures/mh_low_temperature.png) helps inspect the low-temperature points. It is not a finite-size-scaling or BKT transition measurement.
 
-## 6. Verification boundaries and next research questions
+## 6. Verification boundaries and research limitations
 
 The saved-data analysis checked 35 input-file hashes against the prior audit, preserving rejected repeats and all records. Five targeted statistical implementation checks passed. Independent point estimates and block-bootstrap checks agreed at representative points. Packaging this public snapshot checks source/output fingerprints; it does not repeat those physical audits.
 
 The original strict cross-platform replay comparator failed on last-bit derived `log1p`/`exp` values. Independent auditing found at most approximately one ULP difference, with identical candidate configurations, retained MH states and acceptance decisions. The original strict failure remains a failure; no frozen guard was relaxed. Complete intermediate micro-trajectories were not saved, so endpoint/accumulated-score verification is not independent recomputation of every transition density from saved full paths.
 
-Useful next questions are whether the paired advantage repeats for training seeds 22/33, how much is attributable to the score constraint versus capacity/optimization changes, and whether improvements persist under matched accuracy and total cost on larger lattices. These are **proposed studies**, not completed results or automatically launched jobs. Three training seeds would require four additional free/Nelson models beyond the current seed-11 pair.
+This study used one paired training seed. It did not isolate every effect of model capacity or optimization, or establish performance at matched accuracy and cost on larger lattices. The final report documents the subsequent scaling experiments.
 
-The current evidence does not establish universal Nelson superiority, continuous-temperature correctness, a BKT critical point, elimination of critical slowing down, or speedup over Wolff. [Method and attribution](method.md), [earlier baseline results](results.md), and [publication provenance](../../publication/README.md) provide the remaining context.
+The evidence does not establish universal Nelson superiority, continuous-temperature correctness, a BKT critical point, elimination of critical slowing down, or speedup over Wolff. [Method and attribution](method.md), [earlier baseline results](results.md), and [publication provenance](../../publication/README.md) provide context.

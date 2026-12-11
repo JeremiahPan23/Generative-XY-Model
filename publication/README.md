@@ -1,6 +1,16 @@
-# Curated study artifacts
+# Completed PHY4270 project archive
 
-**For the current report, start with the [report evidence index](report-evidence/README.md).** It maps the original report comparisons to figures, tables, plotting tools and verification roles.
+## Final deliverables
+
+- [Final Report PDF](final-report/PHY4270_Final_Report.pdf)
+- [Final Presentation PDF and cover preview](presentation/README.md)
+- [Final file checksums](final-release.json)
+
+The public report omits the student number and repairs an evidence hyperlink. The academic content matches the submitted report.
+
+## Research evidence
+
+The [report evidence index](report-evidence/README.md) maps the original report comparisons to figures, tables, plotting tools and verification roles.
 
 The [Senior Project presentation](presentation/README.md) summarizes the research. The [December 2026 evidence update](research-update-2026-12-04/README.md) includes the 15-temperature scan, matched global-attention comparisons, and stepwise MH results on the 16 × 16 lattice. The [December manifest](december-2026-manifest.json) records file hashes for this release.
 
@@ -17,7 +27,7 @@ This catalog preserves the earlier public exports, including the package prepare
 | [path_steps_2000.csv](results/path_steps_2000.csv), [figure](figures/path_steps_2000.png) | 21 fixed-model generation-step settings, three earlier seeds, through `N=2000`; no retraining |
 | [three_temperatures.csv](results/three_temperatures.csv), [figure](figures/three_temperatures.png) | Nine separately trained single-temperature models; not a three-seed Nelson replication |
 
-The [progress guide](../docs/public/progress.md) explains budgets, normalization, uncertainties and comparisons. Complete-sampler physics uses MH-corrected records, including rejection repeats. Raw is a separate diagnostic. Higher acceptance or candidate-weight ESS/n does not establish a speedup or remove finite-chain limitations.
+The [October 4 × 4 study](../docs/public/progress.md) explains budgets, normalization and uncertainty. Complete-sampler physics uses MH-corrected records, including rejection repeats. Raw proposals characterize the generator. Higher acceptance or candidate-weight ESS/n does not establish a speedup.
 
 ## Original baseline and historical references
 
@@ -26,7 +36,7 @@ The [progress guide](../docs/public/progress.md) explains budgets, normalization
 | [training_budget.csv](results/training_budget.csv), [JSON](results/training_budget.json), [figure](figures/training_budget.png) | 27 seed/budget/generation-step settings, including unfavorable outcomes and failed screening |
 | [generation_steps.csv](results/generation_steps.csv), [JSON](results/generation_steps.json), [figure](figures/generation_steps.png) | Three 5,000-update models at 32/64/128 generation steps |
 | [sticking_mechanism.json](results/sticking_mechanism.json), [figure](figures/sticking_mechanism.png) | Recorded 12,406-rejection case, replay checks and limits |
-| [Wolff gallery](figures/reference_multitemperature.png), [statistics](figures/reference_statistics.png), [FM / Wolff comparison](figures/legacy_fm_wolff.png) | Separate **32 × 32** historical reference scan and supervised flow-matching baseline; not the current same-size SPS validation |
+| [Wolff gallery](figures/reference_multitemperature.png), [statistics](figures/reference_statistics.png), [FM / Wolff comparison](figures/legacy_fm_wolff.png) | Historical **32 × 32** reference scan and supervised flow-matching baseline |
 
 PDF copies remain where the original analyses generated them. See the [baseline guide](../docs/public/results.md) and [historical method guide](../docs/public/legacy.md) for context.
 
